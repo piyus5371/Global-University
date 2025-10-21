@@ -1,0 +1,103 @@
+PIYUSH SHARMA
+Frontend Web Developer
+
+CONTACT INFORMATION
+Phone: +91 8577035868
+Email: piyushsharma0864@gmail.com
+LinkedIn: linkedin.com/in/piyush-sharma-557008372
+GitHub: github.com/piyus5371
+Location: Malad East, Mumbai 400097
+
+
+PROFESSIONAL SUMMARY
+
+Motivated and detail-oriented Frontend Developer with hands-on expertise in modern web technologies including HTML5, CSS3, JavaScript, and React. Self-driven learner with a proven track record of building responsive, user-centric web applications from concept to deployment. Proficient in component-based architecture, responsive design principles, and version control systems. Eager to contribute technical skills and creative problem-solving abilities to a dynamic development team while continuing to grow professionally in a collaborative environment.
+
+
+TECHNICAL SKILLS
+
+Frontend Development: HTML5, CSS3, JavaScript, ES6, React.js, Bootstrap, Responsive Web Design, Component-Based UI Development, React Hooks, Mobile-First Development, Cross-Browser Compatibility, DOM Manipulation, AJAX, Fetch API
+
+Version Control: Git, GitHub, Branching, Merging, Pull Requests, Collaborative Development Workflows
+
+UI/UX Design: User Interface Design, User Experience Best Practices, Responsive Design Principles, Wireframing, Accessibility Standards
+
+Tools and Software: VS Code, Visual Studio Code, Browser DevTools, Chrome DevTools, Code Debugging, Testing, Microsoft Office Suite, Microsoft Word, Microsoft Excel, Microsoft PowerPoint
+
+Soft Skills: Problem Solving, Analytical Thinking, Self-Motivated Learning, Continuous Improvement, Team Collaboration, Effective Communication, Attention to Detail, Code Quality, Time Management, Project Delivery, Adaptability, Quick Learner
+
+
+PROJECTS
+
+Global University Website
+Technologies: HTML5, CSS3, JavaScript
+GitHub: https://github.com/piyus5371/Global-University.git
+
+- Designed and developed a fully responsive multi-page educational website featuring 5+ sections including Home, About, Courses, Blog, and Contact pages
+- Implemented clean semantic HTML5 structure ensuring accessibility standards and SEO optimization
+- Created custom CSS3 styling with smooth animations, transitions, and modern design patterns for enhanced user engagement
+- Built interactive JavaScript functionalities including responsive navigation menu toggle, form validation, and dynamic content loading
+- Ensured cross-browser compatibility and seamless mobile responsiveness across all device sizes and screen resolutions
+- Focused on intuitive user interface design with smooth navigation flow and optimal user experience
+- Applied industry best practices for code organization, maintainability, scalability, and documentation
+- Demonstrated ability to deliver production-ready professional web applications independently
+
+
+EDUCATION
+
+Bachelor of Commerce (B.Com)
+Veer Bahadur Singh Purvanchal University (Ramdev Mahavidyalay)
+Expected Graduation: 2026
+Status: In Progress
+
+Higher Secondary Certificate (H.S.C.) - Science Stream
+Sharvoday Inter College, U.P. Board
+Graduation Date: March 2024
+
+Secondary School Certificate (S.S.C.)
+Subhash Inter College, U.P. Board
+Graduation Date: March 2022
+
+
+CERTIFICATIONS
+
+Advanced Computer Skills
+Issuing Organization: WorkIndia
+Year: 2024
+
+Advanced Microsoft Excel
+Issuing Organization: WorkIndia
+Year: 2024
+
+
+PROFESSIONAL OBJECTIVES
+
+Actively seeking internship or entry-level opportunities in frontend development to apply technical knowledge in real-world projects. Committed to contributing to team success through dedication, continuous learning, and collaborative problem-solving. Eager to expand skill set in modern JavaScript frameworks, responsive design, and web performance optimization while building scalable, maintainable, and user-friendly web applications. Aspiring to grow into a full-stack developer role through hands-on experience and professional mentorship.
+
+
+KEY STRENGTHS
+
+Self-Taught and Proactive: Independently mastered frontend technologies through online resources, documentation, and hands-on project development
+
+Quick Learner: Rapidly adapts to new technologies, tools, frameworks, and development methodologies
+
+Detail-Oriented: Committed to writing clean, maintainable, and well-documented code following industry best practices
+
+User-Focused: Prioritizes user experience, accessibility, and performance in all development work
+
+Collaborative Mindset: Excellent communication skills with proven ability to work effectively in team environments
+
+
+ADDITIONAL INFORMATION
+
+Date of Birth: February 7, 2006
+Languages: English (Fluent), Hindi (Native)
+Availability: Immediate
+Work Authorization: Authorized to work in India
+
+
+KEYWORDS
+HTML, HTML5, CSS, CSS3, JavaScript, React, ReactJS, React.js, Bootstrap, Responsive Design, Web Development, Frontend, Frontend Developer, UI Developer, User Interface, UX, User Experience, Git, GitHub, Version Control, Agile, Team Player, Problem Solver, Web Designer, Mobile Responsive, Cross Browser, SEO, Accessibility, ES6, Modern JavaScript, Single Page Application, SPA, Component Based Development
+
+
+References available upon request
